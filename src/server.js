@@ -48,8 +48,7 @@ const panel = (publicPost = false) => ({
         { label: 'Протект', value: 'fury:protect', description: 'Время и обновление протекта', emoji: { name: '🛡️' } },
         { label: 'Рейды', value: 'fury:raids', description: 'Ближайшие рейды и участие', emoji: { name: '🎯' } },
         { label: 'Задачи', value: 'fury:tasks', description: 'Список задач отряда', emoji: { name: '📋' } },
-        { label: 'Склад', value: 'fury:explosives', description: 'Запасы и редактирование взрывчатки', emoji: { name: '📦' } },
-        { label: 'Миникарта', value: 'fury:minimap', description: 'Скачать миникарту SCUM HUB для Windows', emoji: { name: '🗺️' } }
+        { label: 'Склад', value: 'fury:explosives', description: 'Запасы и редактирование взрывчатки', emoji: { name: '📦' } }
       ] }),
       row(button('НАС РЕЙДЯТ', 'fury:alarm', 4), { type: 2, style: 5, label: 'SCUM HUB ↗', url: homepage }, { type: 2, style: 5, label: 'КАРТА ↗', url: homepage.replace(/\/?(?:\?.*)?$/, '/') + '?section=map' })
     ]
